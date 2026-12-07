@@ -1,4 +1,4 @@
-**Que fait ce script : **
+**Que fait ce script :**
 Ce code permet d'afficher les nombres de "0 à 10000" qui doit faire moins de 5ko en terme de taille.
 
 **Fonctionnalités :** 
